@@ -99,6 +99,6 @@ PRs and ideas welcome. Break it, improve it, make it faster.
 
 ## License
 
-AGPL3, see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE).
 
 Made by [Volkan Kücükbudak](https://github.com/volkansah)
